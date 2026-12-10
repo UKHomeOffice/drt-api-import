@@ -8,7 +8,7 @@ object AppDependencies {
   val compileDependencies: Seq[ModuleID] = Seq(
     "org.apache.pekko"           %% "pekko-stream"          % pekkoVersion,
     "org.apache.pekko"           %% "pekko-http"            % pekkoHttpVersion,
-    "ch.qos.logback"              % "logback-classic"       % "1.6.7",
+    "ch.qos.logback"              % "logback-classic"       % "1.6.8",
     "ch.qos.logback.contrib"      % "logback-json-classic"  % "0.1.5",
     "ch.qos.logback.contrib"      % "logback-jackson"       % "0.1.5",
     "com.fasterxml.jackson.core"  % "jackson-databind"      % "2.21.8",
@@ -19,7 +19,7 @@ object AppDependencies {
     "com.typesafe.slick"         %% "slick"                 % slickVersion,
     "com.typesafe.slick"         %% "slick-hikaricp"        % slickVersion,
     "org.apache.pekko"           %% "pekko-http-spray-json" % pekkoHttpVersion,
-    "org.postgresql"              % "postgresql"            % "42.7.14",
+    "org.postgresql"              % "postgresql"            % "42.7.15",
     "com.github.gphat"           %% "censorinus"            % "2.1.16"
   )
 
